@@ -1,0 +1,11 @@
+const {Schema, model} = require("mongoose")
+
+const PRODUCT_SCHEMA = new Schema({
+    name:String,
+    brand:String,
+    price:Number
+   
+})
+ const PRODUCT_MODEL = model("product", PRODUCT_SCHEMA)
+
+ module.exports = PRODUCT_MODEL
